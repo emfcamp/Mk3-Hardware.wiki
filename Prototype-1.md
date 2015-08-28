@@ -26,13 +26,13 @@
 
 | Pin | Name | Used function | Connected to |
 |---|---|---|---|
-| 1 | Vbat  |   |   |
+| 1 | Vbat  |   | Connect to Vbat via potential divider + cap  |
 | 2 | PC13  |   |   |
 | 3 | PC14  | 32kHz osc |   |
 | 4 | PC15  | 32Khz osc  |   |
 | 5 | PH0  | HSE osc  |   |
 | 6 | PH1  | HSE osc |   |
-| 7 | NRST  |   |   |
+| 7 | NRST  |   | connect to SWD header  |
 | 8 | PC0  |   |   |
 | 9 | PC1  |   |   |
 |10 | PC2  |   |   |
@@ -55,9 +55,9 @@
 |27 | PB1  |   |   |
 |28 | PC2  |   |   |
 |29 | PC10  |   |   |
-|30 | VCAP1  |   |   |
-|31 | VSS  |   | needs optional jumper to be compatible with 405/7   |
-|32 | VDD  |   |   |
+|30 | VCAP1  |   | 4.1uF, ESR <= 1ohm  |
+|31 | Vss  |   | needs optional jumper to be compatible with 405/7   |
+|32 | Vdd  |   |   |
 |33 | PB12  |   |   |
 |34 | PB13  |   |   |
 |35 | PB14  |   |   |
@@ -85,7 +85,7 @@
 |57 | PB5  |   |   |
 |58 | PB6  |   |   |
 |59 | PB7  |   |   |
-|60 | BOOT0  |   |   |
+|60 | BOOT0  |   | needs a switch (or some arrangement with existing switches)  |
 |61 | PB8  |   |   |
 |62 | PB9  |   |   |
 |63 | Vss  |   |   |

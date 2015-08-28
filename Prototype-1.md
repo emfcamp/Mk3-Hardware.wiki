@@ -7,7 +7,7 @@
 
 # Peripheral Table
 
-| Part | | Peripherals Required  | Notes  |   |
+| Part | Peripherals Required  | Notes  |   |
 |---|---|---|---|---|
 | CC3100  | 4-wire SPI + 2xIRQ + n xGPIO  | Best to have its own SPI peripheral  |   |   |
 | ESP8266 | UART + 3x GPIO | Alternative to CC3100 |||

@@ -56,7 +56,7 @@ At this point, flashing the STM32 worked the first time i did it, but since then
 # Flashing using DFU
 This needs a bit of tweaking on your board:
 
-Flip your STM32 Discovery over and find the solder bridge labelled SB2.  You'll need to bridge this with solder to enable the DFU bootloader.
+Flip your STM32 Discovery over and find the solder bridge labelled SB20.  You'll need to bridge this with solder to enable the DFU bootloader.
 
 Put a Regular Jumper between pin BOOT0 and VDD on the top of your Discovery board.  this forces the stm32 to run its bootloader instead of booting up the code as specified.
 

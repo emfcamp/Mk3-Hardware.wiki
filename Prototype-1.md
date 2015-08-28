@@ -10,6 +10,7 @@
 | Part | | Peripherals Required  | Notes  |   |
 |---|---|---|---|---|
 | CC3100  | 4-wire SPI + 2xIRQ + n xGPIO  | Best to have its own SPI peripheral  |   |   |
+| ESP8266 | UART + 3x GPIO | Alternative to CC3100 |||
 | Screen  | 3-wire SPI + n xGPIO  | Best to have its own SPI peripheral  |   |   |
 | Light sensor  | 1x ADC  |   |   |   |
 | Joystick  | 5x GPIO  |   |   |   |

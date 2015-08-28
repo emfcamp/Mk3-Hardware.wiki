@@ -15,7 +15,7 @@
 | Light sensor  | 1x ADC  |   |   |   |
 | Joystick  | 5x GPIO  |   |   |   |
 | D-Pad  | 4x GPIO  | See if a button combination can be connected to BOOT0   |   |  |
-| Ws2812  | SPI MOSI  |  Will probably have to share. Will need an AND gate to disable when not asserted. |   |   |
+| Ws2812  | SPI MOSI  |  Will probably have to share. Will need an AND gate to disable when not asserted (or use the STM32 pin remapping). |   |   |
 | SD Card | SDIO + n xGPIO  |   |   |   |
 | USB | USB pins | Some attention needed to USB otg power arrangement | | |
 | Lipo charger | 2x GPIO | For 'charging' detect. STM32 could potentially control charge rate based on current available from host ||||

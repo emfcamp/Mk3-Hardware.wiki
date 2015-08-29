@@ -24,6 +24,7 @@
 | Expansion headers | 1x I2C,SPI,UART; n xPWM; n xGPIO | These comms peripherals should not be shared with internal ones |||
 
 # Pinmap
+Based on using STM32F401RE as the MCU
 
 | Pin | Name | Used function | Connected to |
 |---|---|---|---|

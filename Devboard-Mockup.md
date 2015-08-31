@@ -7,8 +7,8 @@ The Devboard Mockup is a lash-up of some development boards that we'll be using 
 ## Install dependencies
     $ sudo apt-get install build-essential libreadline-dev libffi-dev git gdb-arm-none-eabi libnewlib-arm-none-eabi dfu-util
 
-## Grab tweaked version of micropython
-    $ git clone git@github.com:thinkl33t/micropython.git
+## Grab micropython
+    $ git clone git@github.com:micropython/micropython.git
 
 ## Compile
     $ cd micropython/stmhal

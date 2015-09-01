@@ -95,4 +95,16 @@ Use dfu-util to flash the new firmware:
     Download done.
     done parsing DfuSe file
 
-Remove the BOOT0 jumper and hit the reset button. You should get a USB drive and a serial port showing up.  Woo micropython!
+Remove the BOOT0 jumper and hit the reset button. You should get a USB drive and a serial port showing up.  Woo micro python!
+
+## OSX setup
+This will only allow compiling of the stmhal port, more work is needed to compile the unix port
+
+From https://launchpad.net/gcc-arm-embedded grab and extract gcc-arm-none-eabi-4_9-2015q2-20150609-mac.tar I keep it in ~/Developer/arm-cs-tools, which is also added to my $PATH as ~/Developer/arm-cs-tools/bin
+
+For dfu upload
+    $ sudo port install dfu-util
+
+I've also got Xcode command line tools installed and have done the usually xcode-select install
+    $ xcode-select --install
+

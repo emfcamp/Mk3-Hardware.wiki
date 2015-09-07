@@ -7,16 +7,16 @@
 
 # Peripheral Table
 
-| Part | Peripherals Required  | Notes  |   |
+| Part | Peripherals Required  | Notes  | EXTI lines  | DMA channels |
 |---|---|---|---|---|
-| CC3100  | 4-wire SPI + 2xIRQ + n xGPIO  | Best to have its own SPI peripheral  |   |   |
-| ESP8266 | UART + 3x GPIO | Alternative to CC3100 |||
+| CC3100  | 4-wire SPI + 2xIRQ + n xGPIO  | Best to have its own SPI peripheral  | PE3  | SPI4  |
+| ESP8266 | UART + 3x GPIO | Alternative to CC3100 | - | USART6 |
 | Screen  | 3-wire SPI + n xGPIO  | Best to have its own SPI peripheral  |   |   |
 | Light sensor  | 1x ADC  |   |   |   |
-| Joystick  | 5x GPIO  |   |   |   |
-| D-Pad  | 4x GPIO  | See if a button combination can be connected to BOOT0   |   |  |
-| Ws2812  | SPI MOSI  |  Will probably have to share. Will need an AND gate to disable when not asserted (or use the STM32 pin remapping). |   |   |
-| SD Card | SDIO + n xGPIO  |   |   |   |
+| Joystick  | 5x GPIO  |   | PD8,PD9,PD10,PD11,PD12  |   |
+| D-Pad  | 4x GPIO  | See if a button combination can be connected to BOOT0   | PE7,PE8,PB2,PA1  |  |
+| Ws2812  | SPI MOSI  |   |   |  SPI1 |
+| SD Card | SDIO + n xGPIO  |   | PD15  | SDIO  |
 | USB | USB pins | Some attention needed to USB otg power arrangement | | |
 | Lipo charger | 2x GPIO | For 'charging' detect. STM32 could potentially control charge rate based on current available from host ||||
 | Battery + USB voltage | 2x ADC ||||

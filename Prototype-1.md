@@ -13,7 +13,7 @@
 | ESP8266 | UART + 3x GPIO | Alternative to CC3100 | - | USART6 |
 | Screen  | 3-wire SPI + n xGPIO  | Best to have its own SPI peripheral  |   |   |
 | Light sensor  | 1x ADC  |   |   |   |
-| Joystick  | 5x GPIO  |   | PD8,PD9,PD10,PD11,PD12  |   |
+| Joystick  | 5x GPIO  |   | PD9,PD10,PD11,PD12,PD13  |   |
 | D-Pad  | 4x GPIO  | See if a button combination can be connected to BOOT0   | PE7,PE8,PB2,PA1  |  |
 | Ws2812  | SPI MOSI  |   |   |  SPI1 |
 | SD Card | SDIO + n xGPIO  |   | PD15  | SDIO  |

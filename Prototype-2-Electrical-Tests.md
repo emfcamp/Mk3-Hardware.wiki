@@ -47,12 +47,13 @@ Monitor the power rail when the CC3100 is drawing most current (during calibrate
 
 ##Light Sensor
 Measure the voltages (or ADC readings) under the following conditions
+
 | Test | % of supply voltage | 
 |---|---|
-| Direct sunlight |  |
-|Cloudy | |
-| Inside well lit | |
-|Inside poorly lit | |
+| Direct sunlight |   |
+| Cloudy |  |
+| Inside well lit |  |
+| Inside poorly lit |  |
 
 
 #Communication Interfaces

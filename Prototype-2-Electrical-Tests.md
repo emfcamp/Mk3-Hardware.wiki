@@ -1,5 +1,7 @@
 # Power Management
 
+Tests relating to the power supplies on the board
+
 ## Battery Protection (onboard)
 
 | Test | Expected Values | Test Results |

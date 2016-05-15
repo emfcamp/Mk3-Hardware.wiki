@@ -36,10 +36,33 @@ Tests relating to the power supplies on the board
 Monitor the power rail when the CC3100 is drawing most current (during calibrate or TX). See datasheet page regarding brownout limits. Repeat under the following conditions
 
 | Test | Max voltage droop | 
-|---|---|---|
+|---|---|
 | Powered from battery, with 2x 100u   |  |
 | Powered from USB, with 2x 100u   |  |
 | Powered from battery, with no 100u caps  |  |
 | Powered from USB, with no 100u caps  |  |
 
 
+#Sensors
+
+##Light Sensor
+Measure the voltages (or ADC readings) under the following conditions
+| Test | % of supply voltage | 
+|---|---|
+| Direct sunlight |  |
+|Cloudy | |
+| Inside well lit | |
+|Inside poorly lit | |
+
+
+#Communication Interfaces
+
+##CC3100 SPI
+| Test | Done/notes | 
+|---|---|
+| Check edge characteristics at receiving end when operating at full speed |  |
+
+##Gyro I2C
+| Test | Done/notes | 
+|---|---|
+| Check rise time is good when using internal pullups |  |

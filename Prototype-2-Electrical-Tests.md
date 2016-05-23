@@ -7,7 +7,7 @@ Tests relating to the power supplies on the board
 | Test | Expected Values | Test Results |
 |---|---|---|
 | Over current protection| 2~3A |  |
-| Under voltage protection | ~3V | |
+| Under voltage protection | ~3V | 2.8V |
 | General operation | | |
 
 ## Internal Battery Protection

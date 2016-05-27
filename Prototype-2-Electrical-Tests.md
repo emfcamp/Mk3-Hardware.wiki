@@ -4,52 +4,59 @@ Tests relating to the power supplies on the board
 
 ## Battery Protection (onboard)
 
-| Test | Expected Values | Test Results |
-|---|---|---|
-| Over current protection| 2~3A |  |
-| Under voltage protection | ~3V | 2.8V |
-| General operation | | |
+| Test | Expected Values | Test Results | Done? |
+|---|---|---|---| 
+| Over current protection| 2~3A |  | |
+| Under voltage protection | ~3V | 2.8V |✔ |
+| General operation | | | |
 
 ## Internal Battery Protection
 
-| Test | Expected Values | Test Results |
+| Test | Expected Values | Test Results | Done? |
 |---|---|---|
-| Under voltage protection | ~3V | |
-|Give several charge/discharge cycles | | Charge time: |
+| Under voltage protection | ~3V | | |
+|Give several charge/discharge cycles | | Charge time: | |
 
 ##Main Regulator
 
-| Test | Expected Values | Test Results |
-|---|---|---|
-| Output voltage  | 3.3V | |
-| Able to output current specified in datasheet | ~1.2A | Ripple: |
+| Test | Expected Values | Test Results | Done? |
+|---|---|---|---|
+| Output voltage  | 3.3V | | |
+| Able to output current specified in datasheet | ~1.2A | Ripple: | |
 
 
 ##STM32 Vbat
 
-| Test | Expected Values | Test Results |
-|---|---|---|
+| Test | Expected Values | Test Results | Done? |
+|---|---|---|---|
 | Maintains Vbat within range when in low power mode  | 1.55 < Vbat < 3.6 | |
 
 ##CC3100 power stability
 
 Monitor the power rail when the CC3100 is drawing most current (during calibrate or TX). See datasheet page regarding brownout limits. Repeat under the following conditions
 
-| Test | Max voltage droop | 
-|---|---|
+| Test | Max voltage droop | Done? |
+|---|---|---|
 | Powered from battery, with 2x 100u   |  |
 | Powered from USB, with 2x 100u   |  |
 | Powered from battery, with no 100u caps  |  |
 | Powered from USB, with no 100u caps  |  |
 
 
-#Sensors
+#LEDs
+
+| LED | Value on v0.3 | Confirmed value | Done? |
+|---|---|---|---|
+| Red LED (3.3V) | | | |
+| Green LED (3.3V) | | | |
+| Red LED (5V) | | | |
+| LCD Backlight  | 4.7R |Measured 30mA/LED @ 3.12V - seems too high| | |
 
 ##Light Sensor
 Measure the voltages (or ADC readings) under the following conditions
 
-| Test | % of supply voltage | 
-|---|---|
+| Test | % of supply voltage |  Done? |
+|---|---|---|
 | Direct sunlight |   |
 | Cloudy |  |
 | Inside well lit |  |
@@ -59,11 +66,11 @@ Measure the voltages (or ADC readings) under the following conditions
 #Communication Interfaces
 
 ##CC3100 SPI
-| Test | Done/notes | 
-|---|---|
+| Test | Notes |  Done? |
+|---|---|---|
 | Check edge characteristics at receiving end when operating at full speed |  |
 
 ##Gyro I2C
-| Test | Done/notes | 
-|---|---|
+| Test | Notes |  Done? |
+|---|---|---|
 | Check rise time is good when using internal pullups |  |

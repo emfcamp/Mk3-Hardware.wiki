@@ -10,7 +10,7 @@ Tests relating to the power supplies on the board
 | Under voltage protection | ~3V | 2.8V |✔ |
 | General operation | | | |
 
-## Internal Battery Protection
+## Internal Battery/Protection
 
 | Test | Expected Values | Test Results | Done? |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Tests relating to the power supplies on the board
 
 | Test | Expected Values | Test Results | Done? |
 |---|---|---|---|
-| Output voltage  | 3.3V | | |
+| Output voltage  | 3.3V | 3.28V | |
 | Able to output current specified in datasheet | ~1.2A | Ripple: | |
 
 

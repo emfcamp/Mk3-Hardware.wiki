@@ -76,7 +76,9 @@ Measure the voltages (or ADC readings) under the following conditions
 | Check rise time is good when using internal pullups |  |
 
 #General
+
 After getting each of these working, add a demo to the /examples folder
+
 | Feature | Notes |  Done? |
 |---|---|---|
 | Red LED | | |

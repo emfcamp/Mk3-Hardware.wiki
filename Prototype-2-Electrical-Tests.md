@@ -74,3 +74,18 @@ Measure the voltages (or ADC readings) under the following conditions
 | Test | Notes |  Done? |
 |---|---|---|
 | Check rise time is good when using internal pullups |  |
+
+#General
+After getting each of these working, add a demo to the /examples folder
+| Feature | Notes |  Done? |
+|---|---|---|
+| Red LED | | |
+| Green LED | | |
+| Buzzer | | |
+| FET LED | | |
+| ADC on header | | |
+| DAC on header | | |
+| TIM1/2 on header | | |
+| UART/SPI on header | | |
+| WS2812 LED | | |
+| Buttons/joystick via IRQ | | |

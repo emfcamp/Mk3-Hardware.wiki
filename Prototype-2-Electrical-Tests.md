@@ -13,7 +13,7 @@ Tests relating to the power supplies on the board
 ## Internal Battery Protection
 
 | Test | Expected Values | Test Results | Done? |
-|---|---|---|
+|---|---|---|---|
 | Under voltage protection | ~3V | | |
 |Give several charge/discharge cycles | | Charge time: | |
 

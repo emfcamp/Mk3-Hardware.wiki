@@ -81,11 +81,11 @@ After getting each of these working, add a demo to the /examples folder
 
 | Feature | Notes |  Done? |
 |---|---|---|
-| Red LED | | |
-| Green LED | | |
-| Buzzer | | |
-| FET LED | | |
-| ADC on header | | |
+| Red LED | Test written | |
+| Green LED | Test written | |
+| Buzzer | Test written | |
+| FET LED | Test written | |
+| ADC on header | uPy ADC seems broken for L4 | |
 | DAC on header | | |
 | TIM1/2 on header | | |
 | UART/SPI on header | | |
